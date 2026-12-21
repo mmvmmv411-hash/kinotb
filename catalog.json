@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-21T00:00:00Z",
+  "updatedAt": "2026-12-21T08:00:00Z",
   "titles": [
     {
       "id": "bisova-patelnia",
@@ -109,19 +109,19 @@
       "title": "Зірки за обміном",
       "originalTitle": "Зірки за обміном",
       "year": 2021,
-      "durationMin": 90,
+      "durationMin": 86,
       "genres": [
         "Комедія",
         "Сімейний"
       ],
-      "description": "Українська комедія 2021 року з Ольгою Поляковою та Дзідзьо. Офіційна публікація FILM.UA Group.",
-      "poster": "https://i.ytimg.com/vi/-AVWBVhkYBg/maxresdefault.jpg",
-      "streamUrl": "https://www.youtube.com/watch?v=-AVWBVhkYBg",
-      "license": "Офіційний YouTube · FILM.UA Group",
+      "description": "Українська комедія 2021 року з Ольгою Поляковою та Дзідзьо. Офіційна публікація телеканалу 1+1.",
+      "poster": "https://i.ytimg.com/vi/A0AmIaZ7I0Y/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=A0AmIaZ7I0Y",
+      "license": "Офіційний YouTube · Телеканал 1+1",
       "language": "uk",
       "rating": 0,
       "source": "builtin",
-      "backdrop": "https://i.ytimg.com/vi/-AVWBVhkYBg/maxresdefault.jpg"
+      "backdrop": "https://i.ytimg.com/vi/A0AmIaZ7I0Y/maxresdefault.jpg"
     },
     {
       "id": "spiymaty-kaydasha",
@@ -1013,6 +1013,759 @@
         }
       ],
       "source": "builtin"
+    },
+    {
+      "id": "kakhovskyi-obiekt",
+      "kind": "movie",
+      "title": "Каховський об'єкт",
+      "originalTitle": "Каховський об'єкт",
+      "year": 2025,
+      "durationMin": 99,
+      "genres": [
+        "Жахи",
+        "Бойовик",
+        "Фантастика"
+      ],
+      "description": "Український фантастичний фільм жахів 2025 року: після підриву Каховської дамби військові знаходять засекречений радянський бункер. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/3Ww6zLBdG4w/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=3Ww6zLBdG4w",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/3Ww6zLBdG4w/maxresdefault.jpg"
+    },
+    {
+      "id": "potiah-u-31-hrudnia",
+      "kind": "movie",
+      "title": "Потяг у 31 грудня",
+      "originalTitle": "Потяг у 31 грудня",
+      "year": 2024,
+      "durationMin": 85,
+      "genres": [
+        "Комедія",
+        "Мелодрама"
+      ],
+      "description": "Українська новорічна романтична комедія 2024 року про пасажирів потяга Київ — Львів. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/FTG43MjzI9Q/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=FTG43MjzI9Q",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/FTG43MjzI9Q/maxresdefault.jpg"
+    },
+    {
+      "id": "zhestokost",
+      "kind": "movie",
+      "title": "Жорстокість",
+      "originalTitle": "Жестокость",
+      "year": 1959,
+      "durationMin": 87,
+      "genres": [
+        "Драма"
+      ],
+      "description": "Радянська драма 1959 року режисера Володимира Скуйбіна, російською мовою. Офіційна публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/zhohsNDCi1o/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=zhohsNDCi1o",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/zhohsNDCi1o/maxresdefault.jpg"
+    },
+    {
+      "id": "ty-i-ia",
+      "kind": "movie",
+      "title": "Ти і я",
+      "originalTitle": "Ты и я",
+      "year": 1971,
+      "durationMin": 96,
+      "genres": [
+        "Драма"
+      ],
+      "description": "Радянська драма 1971 року режисерки Лариси Шепітько, російською мовою. Офіційна публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/6u8g8MEYER4/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=6u8g8MEYER4",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/6u8g8MEYER4/maxresdefault.jpg"
+    },
+    {
+      "id": "zhinochyi-likar-3",
+      "kind": "series",
+      "title": "Жіночий лікар 3 сезон",
+      "originalTitle": "Жіночий лікар 3 сезон",
+      "durationMin": 899,
+      "genres": [
+        "Мелодрама",
+        "Драма"
+      ],
+      "description": "Медична мелодрама, серії 1–20 третього сезону. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/QfqqgC3IbwA/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=QfqqgC3IbwA",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "zhinochyi-likar-3-1",
+          "title": "Серії 1–4",
+          "durationMin": 182,
+          "streamUrl": "https://www.youtube.com/watch?v=QfqqgC3IbwA",
+          "poster": "https://i.ytimg.com/vi/QfqqgC3IbwA/maxresdefault.jpg",
+          "description": "Серії 1–4 серіалу «Жіночий лікар 3 сезон»."
+        },
+        {
+          "id": "zhinochyi-likar-3-2",
+          "title": "Серії 5–8",
+          "durationMin": 179,
+          "streamUrl": "https://www.youtube.com/watch?v=2UDHIfxSCWY",
+          "poster": "https://i.ytimg.com/vi/2UDHIfxSCWY/maxresdefault.jpg",
+          "description": "Серії 5–8 серіалу «Жіночий лікар 3 сезон»."
+        },
+        {
+          "id": "zhinochyi-likar-3-3",
+          "title": "Серії 9–12",
+          "durationMin": 180,
+          "streamUrl": "https://www.youtube.com/watch?v=PdijhMXwbAI",
+          "poster": "https://i.ytimg.com/vi/PdijhMXwbAI/maxresdefault.jpg",
+          "description": "Серії 9–12 серіалу «Жіночий лікар 3 сезон»."
+        },
+        {
+          "id": "zhinochyi-likar-3-4",
+          "title": "Серії 13–16",
+          "durationMin": 179,
+          "streamUrl": "https://www.youtube.com/watch?v=4_XEUSXAdpU",
+          "poster": "https://i.ytimg.com/vi/4_XEUSXAdpU/maxresdefault.jpg",
+          "description": "Серії 13–16 серіалу «Жіночий лікар 3 сезон»."
+        },
+        {
+          "id": "zhinochyi-likar-3-5",
+          "title": "Серії 17–20",
+          "durationMin": 179,
+          "streamUrl": "https://www.youtube.com/watch?v=hTlGf0NjQS4",
+          "poster": "https://i.ytimg.com/vi/hTlGf0NjQS4/maxresdefault.jpg",
+          "description": "Серії 17–20 серіалу «Жіночий лікар 3 сезон»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/QfqqgC3IbwA/maxresdefault.jpg"
+    },
+    {
+      "id": "koly-mynule-poperedu",
+      "kind": "series",
+      "title": "Коли минуле попереду",
+      "originalTitle": "Коли минуле попереду",
+      "year": 2016,
+      "durationMin": 529,
+      "genres": [
+        "Мелодрама"
+      ],
+      "description": "Українська мелодрама 2016 року, 12 серій. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/0tA61nhjx5o/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=0tA61nhjx5o",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "koly-mynule-poperedu-1",
+          "title": "Серії 1–2",
+          "durationMin": 89,
+          "streamUrl": "https://www.youtube.com/watch?v=0tA61nhjx5o",
+          "poster": "https://i.ytimg.com/vi/0tA61nhjx5o/maxresdefault.jpg",
+          "description": "Серії 1–2 серіалу «Коли минуле попереду»."
+        },
+        {
+          "id": "koly-mynule-poperedu-2",
+          "title": "Серії 3–4",
+          "durationMin": 88,
+          "streamUrl": "https://www.youtube.com/watch?v=Vti4DaziP14",
+          "poster": "https://i.ytimg.com/vi/Vti4DaziP14/maxresdefault.jpg",
+          "description": "Серії 3–4 серіалу «Коли минуле попереду»."
+        },
+        {
+          "id": "koly-mynule-poperedu-3",
+          "title": "Серії 5–6",
+          "durationMin": 88,
+          "streamUrl": "https://www.youtube.com/watch?v=_IzoFab2Kjw",
+          "poster": "https://i.ytimg.com/vi/_IzoFab2Kjw/maxresdefault.jpg",
+          "description": "Серії 5–6 серіалу «Коли минуле попереду»."
+        },
+        {
+          "id": "koly-mynule-poperedu-4",
+          "title": "Серії 7–8",
+          "durationMin": 88,
+          "streamUrl": "https://www.youtube.com/watch?v=j-r6-q5pCaQ",
+          "poster": "https://i.ytimg.com/vi/j-r6-q5pCaQ/maxresdefault.jpg",
+          "description": "Серії 7–8 серіалу «Коли минуле попереду»."
+        },
+        {
+          "id": "koly-mynule-poperedu-5",
+          "title": "Серії 9–10",
+          "durationMin": 88,
+          "streamUrl": "https://www.youtube.com/watch?v=QuXUk48l8XE",
+          "poster": "https://i.ytimg.com/vi/QuXUk48l8XE/maxresdefault.jpg",
+          "description": "Серії 9–10 серіалу «Коли минуле попереду»."
+        },
+        {
+          "id": "koly-mynule-poperedu-6",
+          "title": "Серії 11–12",
+          "durationMin": 88,
+          "streamUrl": "https://www.youtube.com/watch?v=_AMx_OH7lsk",
+          "poster": "https://i.ytimg.com/vi/_AMx_OH7lsk/maxresdefault.jpg",
+          "description": "Серії 11–12 серіалу «Коли минуле попереду»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/0tA61nhjx5o/maxresdefault.jpg"
+    },
+    {
+      "id": "revansh",
+      "kind": "series",
+      "title": "Реванш",
+      "originalTitle": "Реванш",
+      "year": 2024,
+      "durationMin": 1091,
+      "genres": [
+        "Драма"
+      ],
+      "description": "Український серіал 2024 року, серії 1–24. Офіційна публікація «Серіали 1+1 media».",
+      "poster": "https://i.ytimg.com/vi/XZw6megqfMA/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=XZw6megqfMA",
+      "license": "Офіційний YouTube · Серіали 1+1 media",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "revansh-1",
+          "title": "Серії 1–4",
+          "durationMin": 179,
+          "streamUrl": "https://www.youtube.com/watch?v=XZw6megqfMA",
+          "poster": "https://i.ytimg.com/vi/XZw6megqfMA/maxresdefault.jpg",
+          "description": "Серії 1–4 серіалу «Реванш»."
+        },
+        {
+          "id": "revansh-2",
+          "title": "Серії 5–8",
+          "durationMin": 182,
+          "streamUrl": "https://www.youtube.com/watch?v=UfOfstAyAfI",
+          "poster": "https://i.ytimg.com/vi/UfOfstAyAfI/maxresdefault.jpg",
+          "description": "Серії 5–8 серіалу «Реванш»."
+        },
+        {
+          "id": "revansh-3",
+          "title": "Серії 9–12",
+          "durationMin": 185,
+          "streamUrl": "https://www.youtube.com/watch?v=gkEwHWjPgWE",
+          "poster": "https://i.ytimg.com/vi/gkEwHWjPgWE/maxresdefault.jpg",
+          "description": "Серії 9–12 серіалу «Реванш»."
+        },
+        {
+          "id": "revansh-4",
+          "title": "Серії 13–16",
+          "durationMin": 185,
+          "streamUrl": "https://www.youtube.com/watch?v=okDhQrv_sHE",
+          "poster": "https://i.ytimg.com/vi/okDhQrv_sHE/maxresdefault.jpg",
+          "description": "Серії 13–16 серіалу «Реванш»."
+        },
+        {
+          "id": "revansh-5",
+          "title": "Серії 17–20",
+          "durationMin": 179,
+          "streamUrl": "https://www.youtube.com/watch?v=vdVDNd7Ya1M",
+          "poster": "https://i.ytimg.com/vi/vdVDNd7Ya1M/maxresdefault.jpg",
+          "description": "Серії 17–20 серіалу «Реванш»."
+        },
+        {
+          "id": "revansh-6",
+          "title": "Серії 21–24",
+          "durationMin": 181,
+          "streamUrl": "https://www.youtube.com/watch?v=lLsWWXSy5KE",
+          "poster": "https://i.ytimg.com/vi/lLsWWXSy5KE/maxresdefault.jpg",
+          "description": "Серії 21–24 серіалу «Реванш»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/XZw6megqfMA/maxresdefault.jpg"
+    },
+    {
+      "id": "my-bilshe-nizh-ia",
+      "kind": "series",
+      "title": "Ми більше, ніж я",
+      "originalTitle": "Ми більше ніж я",
+      "year": 2020,
+      "durationMin": 183,
+      "genres": [
+        "Комедія",
+        "Мелодрама"
+      ],
+      "description": "Українська лірична комедія, мінісеріал СТБ. Офіційна публікація «СТБ. Серіал».",
+      "poster": "https://i.ytimg.com/vi/tjcD_e382dc/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=tjcD_e382dc",
+      "license": "Офіційний YouTube · СТБ. Серіал",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "my-bilshe-nizh-ia-1",
+          "title": "Серії 1–2",
+          "durationMin": 94,
+          "streamUrl": "https://www.youtube.com/watch?v=tjcD_e382dc",
+          "poster": "https://i.ytimg.com/vi/tjcD_e382dc/maxresdefault.jpg",
+          "description": "Серії 1–2 серіалу «Ми більше, ніж я»."
+        },
+        {
+          "id": "my-bilshe-nizh-ia-2",
+          "title": "Серії 3–4",
+          "durationMin": 89,
+          "streamUrl": "https://www.youtube.com/watch?v=DDeTRkjYAHQ",
+          "poster": "https://i.ytimg.com/vi/DDeTRkjYAHQ/maxresdefault.jpg",
+          "description": "Серії 3–4 серіалу «Ми більше, ніж я»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/tjcD_e382dc/maxresdefault.jpg"
+    },
+    {
+      "id": "uchenytsia-molfara-2",
+      "kind": "series",
+      "title": "Учениця мольфара 2",
+      "originalTitle": "Учениця мольфара 2",
+      "year": 2026,
+      "durationMin": 2724,
+      "genres": [
+        "Містика",
+        "Мелодрама"
+      ],
+      "description": "Український містичний серіал, 2 сезон, серії 1–60. Офіційна публікація «Серіали 1+1 media».",
+      "poster": "https://i.ytimg.com/vi/DXmvYfa66xQ/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=DXmvYfa66xQ",
+      "license": "Офіційний YouTube · Серіали 1+1 media",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "uchenytsia-molfara-2-1",
+          "title": "Серії 1–3",
+          "durationMin": 132,
+          "streamUrl": "https://www.youtube.com/watch?v=DXmvYfa66xQ",
+          "poster": "https://i.ytimg.com/vi/DXmvYfa66xQ/maxresdefault.jpg",
+          "description": "Серії 1–3 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-2",
+          "title": "Серії 4–6",
+          "durationMin": 136,
+          "streamUrl": "https://www.youtube.com/watch?v=kY_8XB7a-po",
+          "poster": "https://i.ytimg.com/vi/kY_8XB7a-po/maxresdefault.jpg",
+          "description": "Серії 4–6 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-3",
+          "title": "Серії 7–9",
+          "durationMin": 137,
+          "streamUrl": "https://www.youtube.com/watch?v=0MHel6tvU1A",
+          "poster": "https://i.ytimg.com/vi/0MHel6tvU1A/maxresdefault.jpg",
+          "description": "Серії 7–9 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-4",
+          "title": "Серії 10–12",
+          "durationMin": 135,
+          "streamUrl": "https://www.youtube.com/watch?v=JDO8PL5ra88",
+          "poster": "https://i.ytimg.com/vi/JDO8PL5ra88/maxresdefault.jpg",
+          "description": "Серії 10–12 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-5",
+          "title": "Серії 13–15",
+          "durationMin": 136,
+          "streamUrl": "https://www.youtube.com/watch?v=I5c7xPYHrb8",
+          "poster": "https://i.ytimg.com/vi/I5c7xPYHrb8/maxresdefault.jpg",
+          "description": "Серії 13–15 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-6",
+          "title": "Серії 16–18",
+          "durationMin": 137,
+          "streamUrl": "https://www.youtube.com/watch?v=K7sl96ojKMk",
+          "poster": "https://i.ytimg.com/vi/K7sl96ojKMk/maxresdefault.jpg",
+          "description": "Серії 16–18 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-7",
+          "title": "Серії 19–21",
+          "durationMin": 136,
+          "streamUrl": "https://www.youtube.com/watch?v=nySxRlL-HtY",
+          "poster": "https://i.ytimg.com/vi/nySxRlL-HtY/maxresdefault.jpg",
+          "description": "Серії 19–21 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-8",
+          "title": "Серії 22–24",
+          "durationMin": 137,
+          "streamUrl": "https://www.youtube.com/watch?v=iBDIjWtPSfE",
+          "poster": "https://i.ytimg.com/vi/iBDIjWtPSfE/maxresdefault.jpg",
+          "description": "Серії 22–24 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-9",
+          "title": "Серії 25–27",
+          "durationMin": 136,
+          "streamUrl": "https://www.youtube.com/watch?v=fmmZscy7B5g",
+          "poster": "https://i.ytimg.com/vi/fmmZscy7B5g/maxresdefault.jpg",
+          "description": "Серії 25–27 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-10",
+          "title": "Серії 28–30",
+          "durationMin": 136,
+          "streamUrl": "https://www.youtube.com/watch?v=uUHjEfEFA-g",
+          "poster": "https://i.ytimg.com/vi/uUHjEfEFA-g/maxresdefault.jpg",
+          "description": "Серії 28–30 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-11",
+          "title": "Серії 31–33",
+          "durationMin": 134,
+          "streamUrl": "https://www.youtube.com/watch?v=6e0pf9Z19Gc",
+          "poster": "https://i.ytimg.com/vi/6e0pf9Z19Gc/maxresdefault.jpg",
+          "description": "Серії 31–33 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-12",
+          "title": "Серії 34–36",
+          "durationMin": 139,
+          "streamUrl": "https://www.youtube.com/watch?v=-iXvQ8lyhXs",
+          "poster": "https://i.ytimg.com/vi/-iXvQ8lyhXs/maxresdefault.jpg",
+          "description": "Серії 34–36 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-13",
+          "title": "Серії 37–39",
+          "durationMin": 135,
+          "streamUrl": "https://www.youtube.com/watch?v=MsHgjrXnms0",
+          "poster": "https://i.ytimg.com/vi/MsHgjrXnms0/maxresdefault.jpg",
+          "description": "Серії 37–39 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-14",
+          "title": "Серії 40–42",
+          "durationMin": 137,
+          "streamUrl": "https://www.youtube.com/watch?v=W2jsalJaa30",
+          "poster": "https://i.ytimg.com/vi/W2jsalJaa30/maxresdefault.jpg",
+          "description": "Серії 40–42 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-15",
+          "title": "Серії 43–45",
+          "durationMin": 132,
+          "streamUrl": "https://www.youtube.com/watch?v=fZTRHuWxgY0",
+          "poster": "https://i.ytimg.com/vi/fZTRHuWxgY0/maxresdefault.jpg",
+          "description": "Серії 43–45 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-16",
+          "title": "Серії 46–48",
+          "durationMin": 134,
+          "streamUrl": "https://www.youtube.com/watch?v=mjhOu_b9-fI",
+          "poster": "https://i.ytimg.com/vi/mjhOu_b9-fI/maxresdefault.jpg",
+          "description": "Серії 46–48 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-17",
+          "title": "Серії 49–51",
+          "durationMin": 137,
+          "streamUrl": "https://www.youtube.com/watch?v=KQvZIm2QwoU",
+          "poster": "https://i.ytimg.com/vi/KQvZIm2QwoU/maxresdefault.jpg",
+          "description": "Серії 49–51 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-18",
+          "title": "Серії 52–54",
+          "durationMin": 140,
+          "streamUrl": "https://www.youtube.com/watch?v=TSUHF9Vq0HA",
+          "poster": "https://i.ytimg.com/vi/TSUHF9Vq0HA/maxresdefault.jpg",
+          "description": "Серії 52–54 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-19",
+          "title": "Серії 55–57",
+          "durationMin": 136,
+          "streamUrl": "https://www.youtube.com/watch?v=dIS6lUfdhwQ",
+          "poster": "https://i.ytimg.com/vi/dIS6lUfdhwQ/maxresdefault.jpg",
+          "description": "Серії 55–57 серіалу «Учениця мольфара 2»."
+        },
+        {
+          "id": "uchenytsia-molfara-2-20",
+          "title": "Серії 58–60",
+          "durationMin": 142,
+          "streamUrl": "https://www.youtube.com/watch?v=KyEOtIRyM-I",
+          "poster": "https://i.ytimg.com/vi/KyEOtIRyM-I/maxresdefault.jpg",
+          "description": "Серії 58–60 серіалу «Учениця мольфара 2»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/DXmvYfa66xQ/maxresdefault.jpg"
+    },
+    {
+      "id": "prosto-nadiia-2",
+      "kind": "series",
+      "title": "Просто Надія 2 сезон",
+      "originalTitle": "Просто Надія 2 сезон",
+      "year": 2026,
+      "durationMin": 734,
+      "genres": [
+        "Мелодрама"
+      ],
+      "description": "Українська мелодрама СТБ, 2 сезон, серії 1–16. Офіційна публікація «СТБ. Серіал».",
+      "poster": "https://i.ytimg.com/vi/Wlvn700VmSg/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=Wlvn700VmSg",
+      "license": "Офіційний YouTube · СТБ. Серіал",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "prosto-nadiia-2-1",
+          "title": "Серії 1–8",
+          "durationMin": 363,
+          "streamUrl": "https://www.youtube.com/watch?v=Wlvn700VmSg",
+          "poster": "https://i.ytimg.com/vi/Wlvn700VmSg/maxresdefault.jpg",
+          "description": "Серії 1–8 серіалу «Просто Надія 2 сезон»."
+        },
+        {
+          "id": "prosto-nadiia-2-2",
+          "title": "Серії 9–16",
+          "durationMin": 371,
+          "streamUrl": "https://www.youtube.com/watch?v=hE7vDe9Fxao",
+          "poster": "https://i.ytimg.com/vi/hE7vDe9Fxao/maxresdefault.jpg",
+          "description": "Серії 9–16 серіалу «Просто Надія 2 сезон»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/Wlvn700VmSg/maxresdefault.jpg"
+    },
+    {
+      "id": "dvi-sestry",
+      "kind": "series",
+      "title": "Дві сестри",
+      "originalTitle": "Дві сестри",
+      "durationMin": 752,
+      "genres": [
+        "Мелодрама"
+      ],
+      "description": "Українська мелодрама СТБ, усі серії поспіль. Офіційна публікація «СТБ. Серіал».",
+      "poster": "https://i.ytimg.com/vi/bx3KiBpl_TQ/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=bx3KiBpl_TQ",
+      "license": "Офіційний YouTube · СТБ. Серіал",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "dvi-sestry-1",
+          "title": "Усі серії",
+          "durationMin": 752,
+          "streamUrl": "https://www.youtube.com/watch?v=bx3KiBpl_TQ",
+          "poster": "https://i.ytimg.com/vi/bx3KiBpl_TQ/maxresdefault.jpg",
+          "description": "Усі серії серіалу «Дві сестри»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/bx3KiBpl_TQ/maxresdefault.jpg"
+    },
+    {
+      "id": "mama",
+      "kind": "series",
+      "title": "Мама",
+      "originalTitle": "Мама",
+      "year": 2021,
+      "durationMin": 371,
+      "genres": [
+        "Драма",
+        "Воєнний"
+      ],
+      "description": "Українська воєнна драма СТБ, усі серії поспіль. Офіційна публікація «СТБ. Серіал».",
+      "poster": "https://i.ytimg.com/vi/btdvDRYt2_c/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=btdvDRYt2_c",
+      "license": "Офіційний YouTube · СТБ. Серіал",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "mama-1",
+          "title": "Усі серії",
+          "durationMin": 371,
+          "streamUrl": "https://www.youtube.com/watch?v=btdvDRYt2_c",
+          "poster": "https://i.ytimg.com/vi/btdvDRYt2_c/maxresdefault.jpg",
+          "description": "Усі серії серіалу «Мама»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/btdvDRYt2_c/maxresdefault.jpg"
+    },
+    {
+      "id": "cheburashka-snehovyky",
+      "kind": "cartoon",
+      "title": "Чебурашка: Неправильні сніговики",
+      "originalTitle": "Чебурашка. Неправильные снеговики",
+      "year": 2026,
+      "durationMin": 26,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Нові серії «Чебурашки» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/MMzpJsQ4OUE/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=MMzpJsQ4OUE",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/MMzpJsQ4OUE/maxresdefault.jpg"
+    },
+    {
+      "id": "cheburashka-sosulky",
+      "kind": "cartoon",
+      "title": "Чебурашка: Бурульки",
+      "originalTitle": "Чебурашка. Сосульки",
+      "year": 2026,
+      "durationMin": 27,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Нові серії «Чебурашки» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/_hueblouVzk/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=_hueblouVzk",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/_hueblouVzk/maxresdefault.jpg"
+    },
+    {
+      "id": "umka-khtre-chastuvannia",
+      "kind": "cartoon",
+      "title": "Умка: Хитре частування",
+      "originalTitle": "Умка. Хитрое угощение",
+      "year": 2026,
+      "durationMin": 56,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Нова серія мультсеріалу «Умка» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/P3d1AyL2orA/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=P3d1AyL2orA",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/P3d1AyL2orA/maxresdefault.jpg"
+    },
+    {
+      "id": "umka-krashchyi-podarunok",
+      "kind": "cartoon",
+      "title": "Умка: Найкращий подарунок",
+      "originalTitle": "Умка. Лучший подарок",
+      "year": 2026,
+      "durationMin": 44,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Нова серія мультсеріалу «Умка» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/cH762gvWLMc/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=cH762gvWLMc",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/cH762gvWLMc/maxresdefault.jpg"
+    },
+    {
+      "id": "prostokvashyno-zyma",
+      "kind": "cartoon",
+      "title": "Зима в Простоквашино",
+      "originalTitle": "Зима в Простоквашино",
+      "year": 2026,
+      "durationMin": 36,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Добірка зимових серій «Простоквашино» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/WIIZwA5lOPc/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=WIIZwA5lOPc",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/WIIZwA5lOPc/maxresdefault.jpg"
+    },
+    {
+      "id": "prostokvashyno-prygody",
+      "kind": "cartoon",
+      "title": "Нове Простоквашино: У пошуках пригод",
+      "originalTitle": "Новое Простоквашино. В поисках приключений",
+      "year": 2026,
+      "durationMin": 41,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Новорічна серія «Простоквашино» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/rK6KEy8RRkY/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=rK6KEy8RRkY",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/rK6KEy8RRkY/maxresdefault.jpg"
+    },
+    {
+      "id": "nu-pogodi-novorichnyi-monstr",
+      "kind": "cartoon",
+      "title": "Ну, постривай!: Новорічний монстр",
+      "originalTitle": "Ну, погоди! Новогодний монстр",
+      "year": 2026,
+      "durationMin": 37,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Добірка серій «Ну, постривай!» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/lG70cKe4Syg/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=lG70cKe4Syg",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/lG70cKe4Syg/maxresdefault.jpg"
+    },
+    {
+      "id": "ludlville-novorichna-hra",
+      "kind": "cartoon",
+      "title": "Лудлвілль: Новорічна гра",
+      "originalTitle": "Лудлвилль. Новогодняя игра",
+      "year": 2026,
+      "durationMin": 50,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Добірка зимових серій мультсеріалу «Лудлвілль» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/p5dCsj1Npj0/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=p5dCsj1Npj0",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/p5dCsj1Npj0/maxresdefault.jpg"
     }
   ],
   "channels": [
