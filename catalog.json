@@ -1,0 +1,1065 @@
+{
+  "version": 3,
+  "updatedAt": "2026-12-21T00:00:00Z",
+  "titles": [
+    {
+      "id": "bisova-patelnia",
+      "kind": "series",
+      "title": "Бісова пательня",
+      "originalTitle": "Бісова пательня",
+      "year": 2025,
+      "durationMin": 91,
+      "genres": [
+        "Детектив",
+        "Комедія"
+      ],
+      "description": "Український детектив 2025 року. Офіційна публікація «Серіали 1+1 media»: серії 1 і 2.",
+      "poster": "https://i.ytimg.com/vi/H1lLox_txyQ/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=H1lLox_txyQ",
+      "license": "Офіційний YouTube · Серіали 1+1 media",
+      "language": "uk",
+      "featured": true,
+      "episodes": [
+        {
+          "id": "bisova-1-2",
+          "title": "Серії 1–2",
+          "durationMin": 91,
+          "streamUrl": "https://www.youtube.com/watch?v=H1lLox_txyQ",
+          "poster": "https://i.ytimg.com/vi/H1lLox_txyQ/maxresdefault.jpg",
+          "description": "Перші дві серії українського детективу 2025 року."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/H1lLox_txyQ/maxresdefault.jpg"
+    },
+    {
+      "id": "kolona",
+      "kind": "movie",
+      "title": "Колона",
+      "originalTitle": "Колона",
+      "year": 2023,
+      "durationMin": 57,
+      "genres": [
+        "Драма",
+        "Історія"
+      ],
+      "description": "Український фільм 2023 року про російську військову колону. Офіційна публікація телеканалу 1+1.",
+      "poster": "https://i.ytimg.com/vi/9SpGHn5fjjU/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=9SpGHn5fjjU",
+      "license": "Офіційний YouTube · Телеканал 1+1",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/9SpGHn5fjjU/maxresdefault.jpg"
+    },
+    {
+      "id": "dobrovolets",
+      "kind": "series",
+      "title": "Доброволець",
+      "originalTitle": "Доброволець",
+      "year": 2022,
+      "durationMin": 268,
+      "genres": [
+        "Бойовик",
+        "Драма"
+      ],
+      "description": "Український бойовик 2022 року, усі серії. Офіційна публікація «Серіали ICTV».",
+      "poster": "https://i.ytimg.com/vi/PmKDmJ4jjDQ/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=PmKDmJ4jjDQ",
+      "license": "Офіційний YouTube · Серіали ICTV",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "dobrovolets-all",
+          "title": "Усі серії",
+          "durationMin": 268,
+          "streamUrl": "https://www.youtube.com/watch?v=PmKDmJ4jjDQ",
+          "poster": "https://i.ytimg.com/vi/PmKDmJ4jjDQ/maxresdefault.jpg",
+          "description": "Повний показ українського бойовика «Доброволець»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/PmKDmJ4jjDQ/maxresdefault.jpg"
+    },
+    {
+      "id": "puls",
+      "kind": "movie",
+      "title": "Пульс",
+      "originalTitle": "Пульс",
+      "year": 2021,
+      "durationMin": 94,
+      "genres": [
+        "Драма"
+      ],
+      "description": "Українська спортивна драма 2021 року про паралімпійську чемпіонку Оксану Ботурчук. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/VdmJLzYiXfU/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=VdmJLzYiXfU",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "featured": true,
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/VdmJLzYiXfU/maxresdefault.jpg"
+    },
+    {
+      "id": "zirky-za-obminom",
+      "kind": "movie",
+      "title": "Зірки за обміном",
+      "originalTitle": "Зірки за обміном",
+      "year": 2021,
+      "durationMin": 90,
+      "genres": [
+        "Комедія",
+        "Сімейний"
+      ],
+      "description": "Українська комедія 2021 року з Ольгою Поляковою та Дзідзьо. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/-AVWBVhkYBg/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=-AVWBVhkYBg",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/-AVWBVhkYBg/maxresdefault.jpg"
+    },
+    {
+      "id": "spiymaty-kaydasha",
+      "kind": "series",
+      "title": "Спіймати Кайдаша",
+      "originalTitle": "Спіймати Кайдаша",
+      "year": 2020,
+      "durationMin": 705,
+      "genres": [
+        "Драма",
+        "Комедія"
+      ],
+      "description": "Український серіал, розширена версія всіх серій. Офіційна публікація каналу «СТБ. Серіал».",
+      "poster": "https://i.ytimg.com/vi/QSMUnoiiUTc/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=QSMUnoiiUTc",
+      "license": "Офіційний YouTube · СТБ",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "kaydash-all",
+          "title": "Усі серії",
+          "durationMin": 705,
+          "streamUrl": "https://www.youtube.com/watch?v=QSMUnoiiUTc",
+          "poster": "https://i.ytimg.com/vi/QSMUnoiiUTc/maxresdefault.jpg",
+          "description": "Розширена версія українського серіалу «Спіймати Кайдаша»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/QSMUnoiiUTc/maxresdefault.jpg"
+    },
+    {
+      "id": "skazhene-vesillia-2",
+      "kind": "movie",
+      "title": "Скажене весілля 2",
+      "originalTitle": "Скажене Весілля 2",
+      "year": 2019,
+      "durationMin": 98,
+      "genres": [
+        "Комедія"
+      ],
+      "description": "Українська комедія 2019 року. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/Xyz2BAEBdGw/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=Xyz2BAEBdGw",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/Xyz2BAEBdGw/maxresdefault.jpg"
+    },
+    {
+      "id": "skazhene-vesillia",
+      "kind": "movie",
+      "title": "Скажене весілля",
+      "originalTitle": "Скажене Весілля",
+      "year": 2018,
+      "durationMin": 92,
+      "genres": [
+        "Комедія"
+      ],
+      "description": "Українська комедія 2018 року. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/4y_GDxvNlaw/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=4y_GDxvNlaw",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/4y_GDxvNlaw/maxresdefault.jpg"
+    },
+    {
+      "id": "vykradena-pryntsesa",
+      "kind": "cartoon",
+      "title": "Викрадена принцеса: Руслан і Людмила",
+      "originalTitle": "Викрадена принцеса",
+      "year": 2018,
+      "durationMin": 91,
+      "genres": [
+        "Анімація",
+        "Фентезі",
+        "Сімейний"
+      ],
+      "description": "Український повнометражний мультфільм. Офіційна публікація FILM.UA Group.",
+      "poster": "https://i.ytimg.com/vi/sZEufZyNlCE/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=sZEufZyNlCE",
+      "license": "Офіційний YouTube · FILM.UA Group",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/sZEufZyNlCE/maxresdefault.jpg"
+    },
+    {
+      "id": "artystka",
+      "kind": "series",
+      "title": "Артистка",
+      "originalTitle": "Артистка",
+      "year": 2018,
+      "durationMin": 171,
+      "genres": [
+        "Драма",
+        "Мелодрама"
+      ],
+      "description": "Українська мелодрама, усі серії. Офіційна публікація телеканалу 1+1.",
+      "poster": "https://i.ytimg.com/vi/EfkWQbpwhU8/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=EfkWQbpwhU8",
+      "license": "Офіційний YouTube · Телеканал 1+1",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "artystka-all",
+          "title": "Усі серії",
+          "durationMin": 171,
+          "streamUrl": "https://www.youtube.com/watch?v=EfkWQbpwhU8",
+          "poster": "https://i.ytimg.com/vi/EfkWQbpwhU8/maxresdefault.jpg",
+          "description": "Повний показ мінісеріалу «Артистка»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/EfkWQbpwhU8/maxresdefault.jpg"
+    },
+    {
+      "id": "zradnyk",
+      "kind": "movie",
+      "title": "Зрадник",
+      "originalTitle": "Зрадник",
+      "year": 2017,
+      "durationMin": 90,
+      "genres": [
+        "Драма",
+        "Історія"
+      ],
+      "description": "Український фільм 2017 року. Офіційна публікація каналу виробника Native Film.",
+      "poster": "https://i.ytimg.com/vi/od8lX0vQ8DM/hqdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=od8lX0vQ8DM",
+      "license": "Офіційний YouTube · Native Film",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/od8lX0vQ8DM/hqdefault.jpg"
+    },
+    {
+      "id": "ivan-syla",
+      "kind": "movie",
+      "title": "Іван Сила",
+      "originalTitle": "Іван Сила",
+      "year": 2013,
+      "durationMin": 86,
+      "genres": [
+        "Драма",
+        "Історія"
+      ],
+      "description": "Український художній фільм. Офіційна публікація каналу виробника Native Film.",
+      "poster": "https://i.ytimg.com/vi/zQIAnUMZ4HU/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=zQIAnUMZ4HU",
+      "license": "Офіційний YouTube · Native Film",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/zQIAnUMZ4HU/maxresdefault.jpg"
+    },
+    {
+      "id": "shpytal",
+      "kind": "series",
+      "title": "Шпиталь",
+      "originalTitle": "Шпиталь",
+      "year": 2024,
+      "durationMin": 47,
+      "genres": [
+        "Драма",
+        "Мелодрама"
+      ],
+      "description": "Український серіал про лікарів. Офіційна публікація телеканалу 1+1, серія 1.",
+      "poster": "https://i.ytimg.com/vi/1GmVTI_Sklo/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=1GmVTI_Sklo",
+      "license": "Офіційний YouTube · Телеканал 1+1",
+      "language": "uk",
+      "episodes": [
+        {
+          "id": "shpytal-1",
+          "title": "Серія 1",
+          "durationMin": 47,
+          "streamUrl": "https://www.youtube.com/watch?v=1GmVTI_Sklo",
+          "poster": "https://i.ytimg.com/vi/1GmVTI_Sklo/maxresdefault.jpg",
+          "description": "Перша серія українського серіалу «Шпиталь»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/1GmVTI_Sklo/maxresdefault.jpg"
+    },
+    {
+      "id": "za-dvoma-zaitsiamy",
+      "kind": "movie",
+      "title": "За двома зайцями",
+      "originalTitle": "За двома зайцями",
+      "year": 1961,
+      "durationMin": 72,
+      "genres": [
+        "Комедія"
+      ],
+      "description": "Класика українського кіно українською мовою. Офіційна публікація телеканалу 1+1.",
+      "poster": "https://i.ytimg.com/vi/ewkaGqEH508/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=ewkaGqEH508",
+      "license": "Офіційний YouTube · Телеканал 1+1",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/ewkaGqEH508/maxresdefault.jpg"
+    },
+    {
+      "id": "kapitoshka",
+      "kind": "cartoon",
+      "title": "Капітошка",
+      "originalTitle": "Капітошка",
+      "year": 1980,
+      "durationMin": 9,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Український мультфільм 1980 року. Офіційна публікація каналу Ukrainian animation Довженко-Центру.",
+      "poster": "https://i.ytimg.com/vi/cuVHeSDonLc/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=cuVHeSDonLc",
+      "license": "Офіційний YouTube · Ukrainian animation / Довженко-Центр",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/cuVHeSDonLc/maxresdefault.jpg"
+    },
+    {
+      "id": "kapitoshka-povertaysia",
+      "kind": "cartoon",
+      "title": "Повертайся, Капітошко!",
+      "originalTitle": "Повертайся, Капітошко!",
+      "year": 1989,
+      "durationMin": 10,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Продовження українського мультфільму про Капітошку. Офіційна публікація каналу Ukrainian animation.",
+      "poster": "https://i.ytimg.com/vi/zYIo81ORl7M/hqdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=zYIo81ORl7M",
+      "license": "Офіційний YouTube · Ukrainian animation / Довженко-Центр",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/zYIo81ORl7M/hqdefault.jpg"
+    },
+    {
+      "id": "zhinky-prodavaly",
+      "kind": "cartoon",
+      "title": "Як жінки чоловіків продавали",
+      "originalTitle": "Як жінки чоловіків продавали",
+      "year": 1972,
+      "durationMin": 10,
+      "genres": [
+        "Анімація",
+        "Комедія"
+      ],
+      "description": "Український анімаційний фільм за народною піснею. Офіційна публікація каналу Ukrainian animation.",
+      "poster": "https://i.ytimg.com/vi/eharDyGgWWQ/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=eharDyGgWWQ",
+      "license": "Офіційний YouTube · Ukrainian animation / Довженко-Центр",
+      "language": "uk",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/eharDyGgWWQ/maxresdefault.jpg"
+    },
+    {
+      "id": "brilliantova-ruka",
+      "kind": "movie",
+      "title": "Брильянтова рука",
+      "originalTitle": "Бриллиантовая рука",
+      "year": 1968,
+      "durationMin": 99,
+      "genres": [
+        "Комедія",
+        "Детектив"
+      ],
+      "description": "Комедія Леоніда Гайдая. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/M9cGHdVbNXI/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=M9cGHdVbNXI",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/M9cGHdVbNXI/maxresdefault.jpg"
+    },
+    {
+      "id": "operatsiia-y",
+      "kind": "movie",
+      "title": "Операція «И» та інші пригоди Шурика",
+      "originalTitle": "Операция «Ы» и другие приключения Шурика",
+      "year": 1965,
+      "durationMin": 95,
+      "genres": [
+        "Комедія"
+      ],
+      "description": "Комедія Леоніда Гайдая. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/7ICl3sPny94/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=7ICl3sPny94",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/7ICl3sPny94/maxresdefault.jpg"
+    },
+    {
+      "id": "kavkazka-polonianka",
+      "kind": "movie",
+      "title": "Кавказька полонянка",
+      "originalTitle": "Кавказская пленница",
+      "year": 1966,
+      "durationMin": 81,
+      "genres": [
+        "Комедія",
+        "Пригоди"
+      ],
+      "description": "Комедія Леоніда Гайдая. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/0f1LxDfNpv0/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=0f1LxDfNpv0",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/0f1LxDfNpv0/maxresdefault.jpg"
+    },
+    {
+      "id": "ivan-vasylovych",
+      "kind": "movie",
+      "title": "Іван Васильович змінює професію",
+      "originalTitle": "Иван Васильевич меняет профессию",
+      "year": 1973,
+      "durationMin": 92,
+      "genres": [
+        "Комедія",
+        "Фантастика"
+      ],
+      "description": "Комедія Леоніда Гайдая. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/TQ8onQu5QKY/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=TQ8onQu5QKY",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/TQ8onQu5QKY/maxresdefault.jpg"
+    },
+    {
+      "id": "liubov-i-holuby",
+      "kind": "movie",
+      "title": "Любов і голуби",
+      "originalTitle": "Любовь и голуби",
+      "year": 1984,
+      "durationMin": 105,
+      "genres": [
+        "Комедія",
+        "Мелодрама"
+      ],
+      "description": "Комедія Володимира Меньшова. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/qYPVTBIgF7Q/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=qYPVTBIgF7Q",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/qYPVTBIgF7Q/maxresdefault.jpg"
+    },
+    {
+      "id": "dzhentelmeny-udachi",
+      "kind": "movie",
+      "title": "Джентльмени удачі",
+      "originalTitle": "Джентльмены удачи",
+      "year": 1971,
+      "durationMin": 83,
+      "genres": [
+        "Комедія"
+      ],
+      "description": "Комедія Олександра Сєрого. Офіційна FullHD-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/8tJPKSz6Gaw/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=8tJPKSz6Gaw",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/8tJPKSz6Gaw/maxresdefault.jpg"
+    },
+    {
+      "id": "mimino",
+      "kind": "movie",
+      "title": "Міміно",
+      "originalTitle": "Мимино",
+      "year": 1977,
+      "durationMin": 91,
+      "genres": [
+        "Комедія",
+        "Драма"
+      ],
+      "description": "Комедія Георгія Данелії. Офіційна FullHD-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/P4k2LNPRV-0/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=P4k2LNPRV-0",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/P4k2LNPRV-0/maxresdefault.jpg"
+    },
+    {
+      "id": "bile-sontse",
+      "kind": "movie",
+      "title": "Біле сонце пустелі",
+      "originalTitle": "Белое солнце пустыни",
+      "year": 1969,
+      "durationMin": 80,
+      "genres": [
+        "Пригоди",
+        "Бойовик"
+      ],
+      "description": "Пригодницький фільм Володимира Мотиля. Офіційна FullHD-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/GqnqFhc9aho/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=GqnqFhc9aho",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/GqnqFhc9aho/maxresdefault.jpg"
+    },
+    {
+      "id": "berezhys-avto",
+      "kind": "movie",
+      "title": "Бережись автомобіля",
+      "originalTitle": "Берегись автомобиля",
+      "year": 1966,
+      "durationMin": 93,
+      "genres": [
+        "Комедія",
+        "Детектив"
+      ],
+      "description": "Комедія Ельдара Рязанова. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/PGr-NddVue0/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=PGr-NddVue0",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/PGr-NddVue0/maxresdefault.jpg"
+    },
+    {
+      "id": "ia-krokuiu",
+      "kind": "movie",
+      "title": "Я крокую Москвою",
+      "originalTitle": "Я шагаю по Москве",
+      "year": 1963,
+      "durationMin": 77,
+      "genres": [
+        "Комедія",
+        "Мелодрама"
+      ],
+      "description": "Лірична комедія Георгія Данелії. Офіційна FullHD-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/vbjs5zfxDMs/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=vbjs5zfxDMs",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/vbjs5zfxDMs/maxresdefault.jpg"
+    },
+    {
+      "id": "afonia",
+      "kind": "movie",
+      "title": "Афоня",
+      "originalTitle": "Афоня",
+      "year": 1975,
+      "durationMin": 87,
+      "genres": [
+        "Комедія",
+        "Драма"
+      ],
+      "description": "Комедія Георгія Данелії. Офіційна FullHD-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/L9HATyYkZLs/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=L9HATyYkZLs",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/L9HATyYkZLs/maxresdefault.jpg"
+    },
+    {
+      "id": "kalyna-chervona",
+      "kind": "movie",
+      "title": "Калина червона",
+      "originalTitle": "Калина красная",
+      "year": 1973,
+      "durationMin": 107,
+      "genres": [
+        "Драма"
+      ],
+      "description": "Драма Василя Шукшина. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/MYmi--Kot-k/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=MYmi--Kot-k",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/MYmi--Kot-k/maxresdefault.jpg"
+    },
+    {
+      "id": "karnavalna-nich",
+      "kind": "movie",
+      "title": "Карнавальна ніч",
+      "originalTitle": "Карнавальная ночь",
+      "year": 1956,
+      "durationMin": 75,
+      "genres": [
+        "Комедія",
+        "Мюзикл"
+      ],
+      "description": "Музична комедія Ельдара Рязанова російською мовою. Офіційна публікація каналу Mosfilm.",
+      "poster": "https://i.ytimg.com/vi/TxrtUnWBCeI/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=TxrtUnWBCeI",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/TxrtUnWBCeI/maxresdefault.jpg"
+    },
+    {
+      "id": "dilovi-liudy",
+      "kind": "movie",
+      "title": "Ділові люди",
+      "originalTitle": "Деловые люди",
+      "year": 1962,
+      "durationMin": 84,
+      "genres": [
+        "Комедія"
+      ],
+      "description": "Комедія Леоніда Гайдая. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/mPEpMflSsoM/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=mPEpMflSsoM",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/mPEpMflSsoM/maxresdefault.jpg"
+    },
+    {
+      "id": "daite-skarzhnu",
+      "kind": "movie",
+      "title": "Дайте скаргову книгу",
+      "originalTitle": "Дайте жалобную книгу",
+      "year": 1964,
+      "durationMin": 90,
+      "genres": [
+        "Комедія"
+      ],
+      "description": "Комедія Ельдара Рязанова. Офіційна 4K-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/v2nrFBSPHgg/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=v2nrFBSPHgg",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/v2nrFBSPHgg/maxresdefault.jpg"
+    },
+    {
+      "id": "ironia-doli-1",
+      "kind": "movie",
+      "title": "Іронія долі, або З легкою парою. 1 серія",
+      "originalTitle": "Ирония судьбы, или С лёгким паром. 1 серия",
+      "year": 1976,
+      "durationMin": 100,
+      "genres": [
+        "Комедія",
+        "Мелодрама"
+      ],
+      "description": "Перша серія новорічної комедії Ельдара Рязанова. Офіційна публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/Q2Bo1QH3aF8/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=Q2Bo1QH3aF8",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/Q2Bo1QH3aF8/maxresdefault.jpg"
+    },
+    {
+      "id": "sluzhbovyi-roman",
+      "kind": "series",
+      "title": "Службовий роман",
+      "originalTitle": "Служебный роман",
+      "year": 1977,
+      "durationMin": 157,
+      "genres": [
+        "Комедія",
+        "Мелодрама"
+      ],
+      "description": "Комедія Ельдара Рязанова у двох серіях. Офіційна FullHD-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/hR-1QGMK75c/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=hR-1QGMK75c",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "episodes": [
+        {
+          "id": "sluzhbovyi-1",
+          "title": "Серія 1",
+          "durationMin": 87,
+          "streamUrl": "https://www.youtube.com/watch?v=hR-1QGMK75c",
+          "poster": "https://i.ytimg.com/vi/hR-1QGMK75c/maxresdefault.jpg",
+          "description": "Перша серія «Службового роману»."
+        },
+        {
+          "id": "sluzhbovyi-2",
+          "title": "Серія 2",
+          "durationMin": 70,
+          "streamUrl": "https://www.youtube.com/watch?v=kUNy3NrxZAc",
+          "poster": "https://i.ytimg.com/vi/kUNy3NrxZAc/maxresdefault.jpg",
+          "description": "Друга серія «Службового роману»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/hR-1QGMK75c/maxresdefault.jpg"
+    },
+    {
+      "id": "moskva-slozam",
+      "kind": "series",
+      "title": "Москва сльозам не вірить",
+      "originalTitle": "Москва слезам не верит",
+      "year": 1979,
+      "durationMin": 148,
+      "genres": [
+        "Драма",
+        "Мелодрама"
+      ],
+      "description": "Драма Володимира Меньшова у двох серіях. Офіційна FullHD-публікація Мосфільму.",
+      "poster": "https://i.ytimg.com/vi/X7GuhjGZ-xs/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=X7GuhjGZ-xs",
+      "license": "Офіційний YouTube · Мосфільм",
+      "language": "ru",
+      "episodes": [
+        {
+          "id": "moskva-1",
+          "title": "Серія 1",
+          "durationMin": 67,
+          "streamUrl": "https://www.youtube.com/watch?v=X7GuhjGZ-xs",
+          "poster": "https://i.ytimg.com/vi/X7GuhjGZ-xs/maxresdefault.jpg",
+          "description": "Перша серія фільму «Москва сльозам не вірить»."
+        },
+        {
+          "id": "moskva-2",
+          "title": "Серія 2",
+          "durationMin": 81,
+          "streamUrl": "https://www.youtube.com/watch?v=uUVd9j543s8",
+          "poster": "https://i.ytimg.com/vi/uUVd9j543s8/maxresdefault.jpg",
+          "description": "Друга серія фільму «Москва сльозам не вірить»."
+        }
+      ],
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/X7GuhjGZ-xs/maxresdefault.jpg"
+    },
+    {
+      "id": "pryhody-pertsia",
+      "kind": "cartoon",
+      "title": "Пригоди Перця",
+      "originalTitle": "Приключения Перца",
+      "year": 1961,
+      "durationMin": 21,
+      "genres": [
+        "Анімація",
+        "Комедія"
+      ],
+      "description": "Мультфільм Київнаукфільму. У цій офіційній копії звучить російська мова з українськими піснями. Канал Ukrainian animation.",
+      "poster": "https://i.ytimg.com/vi/6jgThM-q3Oc/hqdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=6jgThM-q3Oc",
+      "license": "Офіційний YouTube · Ukrainian animation / Довженко-Центр",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/6jgThM-q3Oc/hqdefault.jpg"
+    },
+    {
+      "id": "cheburashka-2026",
+      "kind": "cartoon",
+      "title": "Чебурашка: усі серії",
+      "originalTitle": "Чебурашка. Все серии подряд",
+      "year": 2026,
+      "durationMin": 76,
+      "genres": [
+        "Анімація",
+        "Сімейний"
+      ],
+      "description": "Добірка серій нового «Чебурашки» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/gQM7ByZ377g/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=gQM7ByZ377g",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/gQM7ByZ377g/maxresdefault.jpg"
+    },
+    {
+      "id": "prostokvashyno-newyear",
+      "kind": "cartoon",
+      "title": "Простоквашино: пастка для Діда Мороза",
+      "originalTitle": "Простоквашино. Ловушка для Деда Мороза",
+      "year": 2025,
+      "durationMin": 37,
+      "genres": [
+        "Анімація",
+        "Сімейний",
+        "Комедія"
+      ],
+      "description": "Новорічний випуск «Простоквашино» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/FKUrn0MK1h8/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=FKUrn0MK1h8",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/FKUrn0MK1h8/maxresdefault.jpg"
+    },
+    {
+      "id": "nu-pogodi-winter",
+      "kind": "cartoon",
+      "title": "Ну, постривай! Зимова добірка",
+      "originalTitle": "Ну, погоди! Зимний сборник",
+      "year": 2024,
+      "durationMin": 36,
+      "genres": [
+        "Анімація",
+        "Сімейний",
+        "Комедія"
+      ],
+      "description": "Зимова добірка серій «Ну, погоди!» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/ig6AfsBfh1w/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=ig6AfsBfh1w",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/ig6AfsBfh1w/maxresdefault.jpg"
+    },
+    {
+      "id": "nu-pogodi-kanykuly",
+      "kind": "cartoon",
+      "title": "Ну, постривай! Канікули",
+      "originalTitle": "Ну, погоди! Каникулы",
+      "year": 2024,
+      "durationMin": 525,
+      "genres": [
+        "Анімація",
+        "Сімейний",
+        "Комедія"
+      ],
+      "description": "Усі серії «Ну, погоди! Каникулы» російською мовою. Офіційний канал Союзмультфільм.",
+      "poster": "https://i.ytimg.com/vi/9q5_DKa2iQ4/maxresdefault.jpg",
+      "streamUrl": "https://www.youtube.com/watch?v=9q5_DKa2iQ4",
+      "license": "Офіційний YouTube · Союзмультфильм",
+      "language": "ru",
+      "rating": 0,
+      "source": "builtin",
+      "backdrop": "https://i.ytimg.com/vi/9q5_DKa2iQ4/maxresdefault.jpg"
+    },
+    {
+      "id": "baltiytsi",
+      "kind": "movie",
+      "title": "Балтійці",
+      "originalTitle": "Балтийцы",
+      "year": 1937,
+      "durationMin": 73,
+      "rating": 7.2,
+      "genres": [
+        "Драма",
+        "Історія"
+      ],
+      "description": "Радянський фільм 1937 року російською мовою про балтійських моряків. Суспільне надбання, відкритий файл Internet Archive.",
+      "poster": "./posters/baltiytsi.jpg",
+      "backdrop": "./posters/baltiytsi.jpg",
+      "streamUrl": "https://archive.org/download/Baltiytsi/Baltiytsi__512kb.mp4",
+      "license": "Public Domain · Internet Archive",
+      "language": "ru",
+      "source": "builtin"
+    },
+    {
+      "id": "zvenyhora",
+      "kind": "movie",
+      "title": "Звенигора",
+      "originalTitle": "Звенигора",
+      "year": 1928,
+      "durationMin": 92,
+      "rating": 8.0,
+      "genres": [
+        "Драма",
+        "Історія"
+      ],
+      "description": "Німий фільм Олександра Довженка. Розмовного діалогу немає, титри в цій копії російською. Суспільне надбання.",
+      "poster": "./posters/zvenigora.jpg",
+      "backdrop": "./posters/zvenigora.jpg",
+      "streamUrl": "https://archive.org/download/zvenigora.-1928./Zvenigora.1928.%28Aleksandr.Dovzhenko-Trilogy%29.720p.x264-Classics.mp4",
+      "license": "Public Domain Mark 1.0 · Internet Archive",
+      "language": "ru",
+      "source": "builtin"
+    },
+    {
+      "id": "big-buck-bunny",
+      "kind": "cartoon",
+      "title": "Великий кролик Бак",
+      "originalTitle": "Big Buck Bunny",
+      "year": 2008,
+      "durationMin": 10,
+      "rating": 8.1,
+      "genres": [
+        "Комедія",
+        "Сімейний",
+        "Пригоди"
+      ],
+      "description": "Короткий мультфільм без діалогів: кролик і троє гризунів. Відкрита анімація Blender Foundation.",
+      "poster": "./posters/bbb.jpg",
+      "backdrop": "./hero/bbb.jpg",
+      "streamUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+      "license": "CC BY 3.0 · Blender Foundation",
+      "language": "silent",
+      "source": "builtin"
+    },
+    {
+      "id": "spring",
+      "kind": "cartoon",
+      "title": "Весна",
+      "originalTitle": "Spring",
+      "year": 2019,
+      "durationMin": 8,
+      "rating": 8.3,
+      "genres": [
+        "Фентезі",
+        "Сімейний",
+        "Пригоди"
+      ],
+      "description": "Мультфільм без діалогів про пастушку, пса і духів природи. Відкритий фільм Blender Animation Studio.",
+      "poster": "./posters/spring.jpg",
+      "backdrop": "./posters/spring.jpg",
+      "streamUrl": "https://archive.org/download/springopenmovie/springopenmovie.mp4",
+      "license": "CC BY 4.0 · Blender Foundation",
+      "language": "silent",
+      "source": "builtin"
+    },
+    {
+      "id": "caminandes",
+      "kind": "series",
+      "title": "Камінандес",
+      "originalTitle": "Caminandes",
+      "year": 2013,
+      "durationMin": 7,
+      "rating": 8.0,
+      "genres": [
+        "Комедія",
+        "Сімейний",
+        "Пригоди"
+      ],
+      "description": "Серіал коротких мультфільмів без діалогів про ламу Коро в Патагонії. Blender Foundation.",
+      "poster": "./posters/llamigos.jpg",
+      "backdrop": "./posters/gran-dillama.jpg",
+      "streamUrl": "https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4",
+      "license": "CC BY · Blender Foundation",
+      "language": "silent",
+      "episodes": [
+        {
+          "id": "caminandes-1",
+          "title": "Серія 1. Драма лами",
+          "durationMin": 2,
+          "streamUrl": "https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4",
+          "poster": "./posters/llama-drama.jpg",
+          "description": "Коро хоче перейти дорогу в Патагонії і стикається з несподіваною перешкодою."
+        },
+        {
+          "id": "caminandes-2",
+          "title": "Серія 2. Велика ділема",
+          "durationMin": 2,
+          "streamUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm",
+          "poster": "./posters/gran-dillama.jpg",
+          "description": "Коро намагається дістатися їжі через паркан і знайомиться з броненосцем."
+        },
+        {
+          "id": "caminandes-3",
+          "title": "Серія 3. Друзі лами",
+          "durationMin": 3,
+          "streamUrl": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
+          "poster": "./posters/llamigos.jpg",
+          "description": "Зимова Патагонія: Коро вже не сам у боротьбі за останню ягоду."
+        }
+      ],
+      "source": "builtin"
+    }
+  ],
+  "channels": [
+    {
+      "id": "kanal-24",
+      "name": "24 Канал",
+      "category": "Новини",
+      "streamUrl": "https://streamvideo.luxnet.ua/news24/livenews.m3u8",
+      "language": "Українська",
+      "description": "Український цілодобовий новинний канал. Офіційний відкритий HLS-ефір.",
+      "source": "builtin"
+    },
+    {
+      "id": "tva",
+      "name": "ТВА",
+      "category": "Новини",
+      "streamUrl": "https://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8",
+      "language": "Українська",
+      "description": "Чернівецький телеканал ТВА: новини Буковини та України.",
+      "source": "builtin"
+    },
+    {
+      "id": "rai-ua",
+      "name": "РАІ",
+      "category": "Пізнавальні",
+      "streamUrl": "https://stream.rai.ua/rai/stream.m3u8",
+      "language": "Українська",
+      "description": "Івано-франківський інформаційно-просвітницький канал РАІ.",
+      "source": "builtin"
+    },
+    {
+      "id": "avers",
+      "name": "Аверс",
+      "category": "Розважальні",
+      "streamUrl": "https://avers.pp.ua/hls/efir.m3u8",
+      "language": "Українська",
+      "description": "Волинський телеканал Аверс: місцеві програми та відкритий ефір.",
+      "source": "builtin"
+    },
+    {
+      "id": "ntk",
+      "name": "НТК",
+      "category": "Розважальні",
+      "streamUrl": "https://stream.ntktv.ua/s/ntk/ntk.m3u8",
+      "language": "Українська",
+      "description": "Коломийський інформаційно-розважальний канал НТК.",
+      "source": "builtin"
+    }
+  ]
+}
